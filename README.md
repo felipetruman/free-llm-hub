@@ -6,7 +6,7 @@
 
 > A unified, community-driven catalog of LLM APIs, inference engines, gateways, and the entire OSS LLM ecosystem.
 
-**Total entries:** 187 • **Last updated:** auto-generated
+**Total entries:** 188 • **Last updated:** auto-generated
 
 
 ## 📑 Table of Contents
@@ -15,7 +15,7 @@
 - [🔌 Inference Providers](#inference-providers) (24)
 - [💰 Subscription Plans](#subscription-plans) (47)
 - [🛠️ Inference Engines (OSS)](#inference-engines-oss) (13)
-- [🚪 Gateways / Routers](#gateways-routers) (11)
+- [🚪 Gateways / Routers](#gateways-routers) (12)
 - [🎨 Specialty APIs](#specialty-apis) (22)
 - [🤖 Agent Frameworks](#agent-frameworks) (5)
 - [📚 LLM Frameworks](#llm-frameworks) (6)
@@ -162,6 +162,7 @@
 | **Portkey AI Gateway** | — | 🟢 Freemium | — | — | [🔗](https://portkey.ai) |
 | **OneAPI** | — | 🏠 Self-hosted | — | — | [🔗](https://github.com/songquanpeng/one-api) |
 | **NewAPI** | — | 🏠 Self-hosted | — | — | [🔗](https://github.com/Calcium-Ion/new-api) |
+| **ai-panel** | — | 🏠 Self-hosted | — | — | [🔗](https://ai.dtok.io) |
 | **Helicone** | — | 🟢 Freemium | — | — | [🔗](https://helicone.ai) |
 | **Langfuse** | — | 🟢 Freemium | — | — | [🔗](https://langfuse.com) |
 | **RouteLLM** | — | 🏠 Self-hosted | — | — | [🔗](https://lmsys.org/blog/2024-07-01-routellm) |

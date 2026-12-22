@@ -281,6 +281,18 @@
   tags: [oneapi-fork-active]
   status: active
 
+- slug: ai-panel
+  name: ai-panel
+  category: gateway
+  subcategory: proxy
+  open_source: true
+  license: MIT
+  github: https://github.com/ai-dashboad/ai-panel
+  website: https://ai.dtok.io
+  pricing: {model: self-hosted}
+  tags: [openai-compatible, anthropic-compatible, self-hosted]
+  status: active
+
 - slug: helicone
   name: Helicone
   category: gateway
