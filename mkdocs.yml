@@ -5,7 +5,10 @@ site_author: Felipe Truman
 repo_url: https://github.com/felipetruman/free-llm-hub
 repo_name: felipetruman/free-llm-hub
 edit_uri: edit/main/docs/
-copyright: Copyright &copy; 2026 Felipe Truman
+copyright: >-
+  Copyright &copy; 2026 Felipe Truman<br>
+  AI tools provided by <a href="https://free.ai/" rel="sponsored">Free.ai</a>
+  <small>(open source maintainer application pending)</small>
 
 theme:
   name: material
