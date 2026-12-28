@@ -32,6 +32,8 @@ jobs:
       - run: |
           # Sync README → docs/index.md
           cp README.md docs/index.md
+          # Keep translation links valid outside the GitHub repository.
+          sed -i -E 's#\]\((\.github/i18n/README\.[A-Za-z-]+\.md)\)#](https://github.com/felipetruman/free-llm-hub/blob/main/\1)#g' docs/index.md
           mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
         with:
